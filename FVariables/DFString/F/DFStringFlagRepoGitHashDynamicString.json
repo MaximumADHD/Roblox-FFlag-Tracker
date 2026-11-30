@@ -1,4 +1,50 @@
 {
-  "Type": "Unified",
-  "Value": "cd43f6ee53353ca3788072444a8a1ffdfe2b1b6e"
+  "Type": "ChannelsAndPlatforms",
+  "Value": {
+    "LIVE": {
+      "AndroidApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "iOSApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacClientBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacDesktopClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacStudioApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacStudioBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCClientBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCDesktopClient": "3de94779ca4944ecf6b2f6eec8ddfb2cb321876b",
+      "PCStudioApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCStudioBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PlayStationClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "UWPApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "XboxClient": "398a244669d7c21aa2f25107549dd861eecbfe70"
+    },
+    "zcanary": {
+      "AndroidApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "iOSApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacClientBootstrapper": "912db382f1174f951cbe78d460aefd3cf0264db2",
+      "MacDesktopClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacStudioApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacStudioBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCClientBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCDesktopClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCStudioApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCStudioBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PlayStationClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "UWPApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "XboxClient": "398a244669d7c21aa2f25107549dd861eecbfe70"
+    },
+    "zintegration": {
+      "AndroidApp": "912db382f1174f951cbe78d460aefd3cf0264db2",
+      "iOSApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacClientBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacDesktopClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "MacStudioApp": "912db382f1174f951cbe78d460aefd3cf0264db2",
+      "MacStudioBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCClientBootstrapper": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCDesktopClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCStudioApp": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "PCStudioBootstrapper": "912db382f1174f951cbe78d460aefd3cf0264db2",
+      "PlayStationClient": "398a244669d7c21aa2f25107549dd861eecbfe70",
+      "UWPApp": "912db382f1174f951cbe78d460aefd3cf0264db2",
+      "XboxClient": "912db382f1174f951cbe78d460aefd3cf0264db2"
+    }
+  }
 }
