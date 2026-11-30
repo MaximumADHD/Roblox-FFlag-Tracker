@@ -1,4 +1,50 @@
 {
-  "Type": "Unified",
-  "Value": "2026-11-30T17:10:45.170Z"
+  "Type": "ChannelsAndPlatforms",
+  "Value": {
+    "LIVE": {
+      "AndroidApp": "2026-11-30T17:20:10.082Z",
+      "iOSApp": "2026-11-30T17:20:36.554Z",
+      "MacClientBootstrapper": "2026-11-30T17:20:36.554Z",
+      "MacDesktopClient": "2026-11-30T17:20:10.082Z",
+      "MacStudioApp": "2026-11-30T17:20:36.554Z",
+      "MacStudioBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PCClientBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PCDesktopClient": "2026-11-30T17:20:10.082Z",
+      "PCStudioApp": "2026-11-30T17:20:10.082Z",
+      "PCStudioBootstrapper": "2026-11-30T17:20:10.082Z",
+      "PlayStationClient": "2026-11-30T17:20:10.082Z",
+      "UWPApp": "2026-11-30T17:20:10.082Z",
+      "XboxClient": "2026-11-30T17:20:10.082Z"
+    },
+    "zcanary": {
+      "AndroidApp": "2026-11-30T17:20:36.554Z",
+      "iOSApp": "2026-11-30T17:20:36.554Z",
+      "MacClientBootstrapper": "2026-11-30T17:20:36.554Z",
+      "MacDesktopClient": "2026-11-30T17:20:36.554Z",
+      "MacStudioApp": "2026-11-30T17:20:36.554Z",
+      "MacStudioBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PCClientBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PCDesktopClient": "2026-11-30T17:20:10.082Z",
+      "PCStudioApp": "2026-11-30T17:20:36.554Z",
+      "PCStudioBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PlayStationClient": "2026-11-30T17:20:36.554Z",
+      "UWPApp": "2026-11-30T17:20:36.554Z",
+      "XboxClient": "2026-11-30T17:20:36.554Z"
+    },
+    "zintegration": {
+      "AndroidApp": "2026-11-30T17:20:36.554Z",
+      "iOSApp": "2026-11-30T17:20:36.554Z",
+      "MacClientBootstrapper": "2026-11-30T17:20:36.554Z",
+      "MacDesktopClient": "2026-11-30T17:20:36.554Z",
+      "MacStudioApp": "2026-11-30T17:20:36.554Z",
+      "MacStudioBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PCClientBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PCDesktopClient": "2026-11-30T17:20:36.554Z",
+      "PCStudioApp": "2026-11-30T17:20:36.554Z",
+      "PCStudioBootstrapper": "2026-11-30T17:20:36.554Z",
+      "PlayStationClient": "2026-11-30T17:20:36.554Z",
+      "UWPApp": "2026-11-30T17:20:36.554Z",
+      "XboxClient": "2026-11-30T17:20:36.554Z"
+    }
+  }
 }
