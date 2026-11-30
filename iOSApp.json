@@ -31,6 +31,7 @@
   "DFFlagRbxStorageCleanupBeforeCleanupTelemetry": false,
   "DFFlagRbxStorageLogAppBackgroundTime": false,
   "DFFlagRbxTransportSetNoSigPipe": true,
+  "DFFlagRbxTransportWebTransportReceiveCreditFix_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-11-30T21:45:25",
   "DFFlagRbxstorageHTTPDontInitInterfaceGatedOnSysRam": true,
   "DFFlagReportInferenceResultToPerfdata2": true,
   "DFFlagSendAppStorageCorruptionTelemetry": true,
