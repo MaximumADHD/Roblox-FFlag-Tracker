@@ -1,38 +1,4 @@
 {
-  "Type": "ChannelsAndPlatforms",
-  "Value": {
-    "LIVE": {
-      "AndroidApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "iOSApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "MacDesktopClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "MacStudioApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PCDesktopClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.InExperienceVirtualProductsRanking",
-      "PCStudioApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PlayStationClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "UWPApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "XboxClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking"
-    },
-    "zcanary": {
-      "AndroidApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "iOSApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "MacDesktopClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "MacStudioApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PCDesktopClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PCStudioApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PlayStationClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "UWPApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "XboxClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking"
-    },
-    "zintegration": {
-      "AndroidApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "iOSApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "MacDesktopClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "MacStudioApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PCDesktopClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PCStudioApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "PlayStationClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "UWPApp": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking",
-      "XboxClient": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking"
-    }
-  }
+  "Type": "Unified",
+  "Value": "Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking"
 }
