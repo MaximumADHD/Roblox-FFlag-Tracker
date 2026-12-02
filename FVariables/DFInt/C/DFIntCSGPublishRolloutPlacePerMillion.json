@@ -1,23 +1,9 @@
 {
-  "Type": "ChannelsAndPlatforms",
+  "Type": "Platforms",
   "Value": {
-    "LIVE": {
-      "MacDesktopClient": 1,
-      "MacStudioApp": 1,
-      "PCDesktopClient": 1,
-      "PCStudioApp": 1
-    },
-    "zcanary": {
-      "MacDesktopClient": 1,
-      "MacStudioApp": 1,
-      "PCDesktopClient": 1,
-      "PCStudioApp": 1
-    },
-    "zintegration": {
-      "MacDesktopClient": 5,
-      "MacStudioApp": 5,
-      "PCDesktopClient": 1,
-      "PCStudioApp": 1
-    }
+    "MacDesktopClient": 5,
+    "MacStudioApp": 5,
+    "PCDesktopClient": 5,
+    "PCStudioApp": 5
   }
 }
