@@ -2724,6 +2724,7 @@
   "FStringAnimationGenerationInAssistantBetaFeatureUrl": "https://devforum.roblox.com/t/studio-beta-generate-r15-animations-from-a-prompt-plus-optional-r6-motion-rebuilder/4977709",
   "FStringAssistantGen3dDefaultModel": "Assistant/qwen36-35b-a3b-rl-2",
   "FStringAssistantSkillsAllowlist": "docs-search: true, scene-analysis: true, device-simulator: true, perf-profiling: true, create-skill: true, unit-test: true, convert-to-streaming:false, process-receipt-misuse: false, instrument-analytics: true, configs-experimentation: true, luau-heap-profiling: false, network-simulator: true, input-action-system: false, open-cloud-usage: true, permissions: true, import-asset: true",
+  "FStringAssistantSkillsAllowlist_Staged": "docs-search: true, scene-analysis: true, device-simulator: true, perf-profiling: true, create-skill: true, unit-test: true, convert-to-streaming:false, process-receipt-misuse: false, instrument-analytics: true, configs-experimentation: true, luau-heap-profiling: false, network-simulator: true, input-action-system: false, open-cloud-usage: true, permissions: true, import-asset: true, ugc-validation: true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-02T23:19:07",
   "FStringAssistantTextureGenImageGenModelOverride": "cube-mesh-image",
   "FStringAssistantUnitTestSubagentModel": "Assistant/glm51-h200",
   "FStringAutoReimportBetaFeatureUrl": "https://devforum.roblox.com/t/studio-beta-auto-reimport-automatically-reimport-external-files-on-changes/4859863",
