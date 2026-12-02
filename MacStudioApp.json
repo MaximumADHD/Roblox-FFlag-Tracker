@@ -129,7 +129,7 @@
   "DFFlagTriangleMeshPartMigrationOnlyMigratedTelemetry": true,
   "DFFlagUGCVaasClientFlowTelemetryEnabled": true,
   "DFFlagUseRigidConstraintForAccessories4": true,
-  "DFFlagValidateUGCAPIsViaUploadEntrypoint_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-02T19:17:18",
+  "DFFlagValidateUGCAPIsViaUploadEntrypoint": true,
   "DFFlagVoxelGridLeanDMOldGridBackCompat": true,
   "DFFlagVoxelHastefulHullTesting": true,
   "DFIntAnalyticsDeferredEventIngestMaxPostByteSize": 10000,
@@ -2779,5 +2779,6 @@
   "FStringSubagentExploreModelName": "Assistant/qwen36-35b-a3b-rl-2",
   "FStringUGCValidationReferenceMeshIdWhitelistForIEC": "95042539578838,105013649116616,106879559138642,112103095097238,115456750755285,120186877469605,133065200553359,133509390297950,136317777413667,137501165952196,72406902642490,73398450409488,82014955839102,83341261757797,83938041172379,85673741210377,89907221691016,90858957817875,92156980286760,98938102305897",
   "FStringUniversalImporterBetaFeatureUrl": "https://devforum.roblox.com/t/studio-beta-universal-importer-import-images-audio-video-and-3d-in-one-place/4316127",
-  "FStringViewportDisplaySizeAPI2BetaFeatureUrl": "https://devforum.roblox.com/t/studio-beta-build-cross-platform-ui-with-the-viewportdisplaysize-api/3880384"
+  "FStringViewportDisplaySizeAPI2BetaFeatureUrl": "https://devforum.roblox.com/t/studio-beta-build-cross-platform-ui-with-the-viewportdisplaysize-api/3880384",
+  "SFFlagUserCCLFollowHumanoidCollisionRules_UniverseFilter": "true;7738524573;7750955984;10765256495;10229958682;10419655626;10768678119;9185311092;5056259915;8269273068;4430449940;10750057560;10766484311;10356701370;8235455862;10531328075;10062590578;9539768872;10464834663;10418381226;8014990599;9102566780;9991421325"
 }
