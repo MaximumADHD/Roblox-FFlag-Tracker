@@ -23,6 +23,8 @@
   "DFFlagPerformanceControlEnableInference": false,
   "DFFlagPerformanceControlEnableMLOomModel2": false,
   "DFFlagPerformanceControlIXPMLOomThresholdIntegration": false,
+  "DFFlagPerformanceControlThermalThrottleCompute_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;2057816960;2026-12-03T18:29:59",
+  "DFFlagPerformanceControlThermalThrottleMemory_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;2057816960;2026-12-03T18:29:59",
   "DFFlagPlayerConfigurerRunLMSTest": true,
   "DFFlagPopLatencyProbeSuspendAware": true,
   "DFFlagPredictedOOM": true,
