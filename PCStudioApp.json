@@ -1426,7 +1426,7 @@
   "FFlagLuauAddConditionalContextForTernary": true,
   "FFlagLuauAllowMixedTables": true,
   "FFlagLuauAlsoInstantiateInferredArguments": false,
-  "FFlagLuauAssignIndexHandlesUnions_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-03T18:35:27",
+  "FFlagLuauAssignIndexHandlesUnions": true,
   "FFlagLuauAutocompleteDotMethodConversion": true,
   "FFlagLuauAutocompleteSingletonsInIndexer": true,
   "FFlagLuauAvoidExcessiveTypeCopying": true,
