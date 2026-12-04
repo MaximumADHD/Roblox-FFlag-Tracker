@@ -622,7 +622,7 @@
   "FIntmi_option_eager_commit": 0,
   "FIntmi_option_page_commit_on_demand": 1,
   "FIntmi_option_page_full_retain": 0,
-  "FIntmi_option_page_retire_max_size_Staged": "32768;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-04T20:16:22",
+  "FIntmi_option_page_retire_max_size": 32768,
   "FIntmi_option_purge_delay": 0,
   "FLogDataModelPatchAnalytics": 6,
   "FLogDebugQuadTreeLogging2": 6,
