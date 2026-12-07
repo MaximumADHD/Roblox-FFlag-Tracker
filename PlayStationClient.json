@@ -1,6 +1,7 @@
 {
   "DFFlagDebugContentProviderSkipPreloadFromTextureManager_PlaceFilter": "true;16277809958",
   "DFFlagDisableLTAnalytics": true,
+  "DFFlagFixNotificationExperienceInviteShareLink_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-07T21:19:48",
   "DFFlagHangDetectionForceCrash": true,
   "DFFlagHangDetectionReport": true,
   "DFFlagHttp2ExcludeCdnReqs": false,
@@ -120,7 +121,6 @@
   "FFlagUseExternalBrowserForAgeGuidelines10ft": true,
   "FFlagUsePlaystationPaymentsProtocolCommonFunctions": true,
   "FFlagVideoCaptureFixDevCallbackCaptureId_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-07T19:40:23",
-  "FFlagVoiceChatDeprecateRejoin2_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-07T19:19:20",
   "FIntDataModelJobMaxStackSizeBytes": 1048576,
   "FIntLoginByUsernameSSOErrorsThrottleHundrethsPercent": 500,
   "FIntLuaAppHomeFeedProfilePosition": 0,
