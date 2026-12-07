@@ -1,8 +1,11 @@
 {
-  "Type": "Channels",
+  "Type": "Platforms",
   "Value": {
-    "LIVE": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled",
-    "zcanary": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled",
-    "zintegration": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled"
+    "AndroidApp": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled",
+    "iOSApp": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled",
+    "MacDesktopClient": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled",
+    "MacStudioApp": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled",
+    "PCDesktopClient": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled",
+    "PCStudioApp": "1;PlayerApp.Discovery.Charts.SeeAll.Exposure;Discovery.Charts.SeeAll.GenreSelector;1841815100;dev_controlled"
   }
 }
