@@ -6,6 +6,8 @@
   "DFIntUwpPurchaseAnalyticsThrottleHundrethsPercent": 10000,
   "DFStringSkipFieldOverwriteWhitelist": "device,osversion,64bit",
   "FFlagHttpBlockCloudClientForwardedForHeader_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-08T21:51:28",
+  "FFlagRbxStorageBrowserCacheSyncHandleReads_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-08T22:29:51",
+  "FFlagSimRuntimeContentEraseWithoutCategoryRescan_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-08T22:27:55",
   "FFlagUWPCheckTTIBlockingDialog": true,
   "FFlagUpdateFmodVorbisDecoder": true,
   "FFlagUwpAlwaysLinkToSlashDownload": false,
