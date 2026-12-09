@@ -162,6 +162,7 @@
   "FFlagWriteBodyToFile2": true,
   "FIntAPNumCompressionFibers": 3,
   "FIntBackgroundProcessingMinInterval": 31536000,
+  "FIntBackgroundProcessingMinInterval_Staged": "120;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;725944146;2026-12-09T00:47:04",
   "FIntConnectionAutoReconnectMaxDurationSeconds": 120,
   "FIntGraphicsMetalMTShaderLoadingThreadCount": 2,
   "FIntMacQualityAssurancePeriod": 5,
