@@ -55,6 +55,7 @@
   "DFIntServerReplicatorSessionSummaryStatsThrottle": 10,
   "DFIntTextSafetyAnalyticsSenderClientToHttpScale": 100000,
   "DFIntTextSafetyAnalyticsSenderMaxEntriesPerRemoteEvent": 5,
+  "DFIntVideoStreamZeroResolutionEventThrottleHundrethsPercent_Staged": "100;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-10T18:15:56",
   "DFLogBootcampCLI210957Log": "Debug,6",
   "DFLogBootcampCLI216726Log": "Warning,6",
   "DFLogTrackHttpRequest": 0,
