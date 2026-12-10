@@ -1526,7 +1526,7 @@
   "FFlagLuauCodegenSetBlockEntryState2": false,
   "FFlagLuauCollapseDirectBoundCycles": true,
   "FFlagLuauComparisonToNilsIsAlwaysOk2": true,
-  "FFlagLuauCompileTableFoldConditionLocals_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1071752937;2026-12-10T00:02:12",
+  "FFlagLuauCompileTableFoldConditionLocals": true,
   "FFlagLuauConcatDoesntAlwaysReturnString": true,
   "FFlagLuauContainsAnyGenericDoesntTraverseIntoExtern": true,
   "FFlagLuauDoNotBlockOnStuckTypeFunctions": true,

@@ -1,4 +1,14 @@
 {
-  "Type": "Unified",
-  "Value": 75
+  "Type": "Platforms",
+  "Value": {
+    "AndroidApp": 75,
+    "iOSApp": 220,
+    "MacDesktopClient": 75,
+    "MacStudioApp": 75,
+    "PCDesktopClient": 75,
+    "PCStudioApp": 75,
+    "PlayStationClient": 75,
+    "UWPApp": 75,
+    "XboxClient": 75
+  }
 }
