@@ -1,8 +1,13 @@
 {
-  "Type": "Channels",
+  "Type": "Platforms",
   "Value": {
-    "LIVE": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
-    "zcanary": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
-    "zintegration": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58"
+    "AndroidApp": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
+    "MacDesktopClient": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
+    "MacStudioApp": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
+    "PCDesktopClient": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
+    "PCStudioApp": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
+    "PlayStationClient": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
+    "UWPApp": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58",
+    "XboxClient": "BadScenesFSS,BadScenesTier0FSS;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;false;494977244;2026-12-10T20:48:58"
   }
 }
