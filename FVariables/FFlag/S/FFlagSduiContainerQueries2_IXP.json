@@ -1,14 +1,38 @@
 {
-  "Type": "Platforms",
+  "Type": "ChannelsAndPlatforms",
   "Value": {
-    "AndroidApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
-    "iOSApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
-    "MacDesktopClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
-    "MacStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
-    "PCDesktopClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
-    "PCStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
-    "PlayStationClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
-    "UWPApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
-    "XboxClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank"
+    "LIVE": {
+      "AndroidApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
+      "iOSApp": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "MacDesktopClient": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "MacStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "PCDesktopClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "PCStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "PlayStationClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "UWPApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
+      "XboxClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank"
+    },
+    "zcanary": {
+      "AndroidApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
+      "iOSApp": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "MacDesktopClient": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "MacStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "PCDesktopClient": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "PCStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "PlayStationClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "UWPApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
+      "XboxClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank"
+    },
+    "zintegration": {
+      "AndroidApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
+      "iOSApp": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "MacDesktopClient": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "MacStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "PCDesktopClient": "1;UserCommunities.Groups.OverviewRedesign;UserCommunities.Groups.OverviewRedesign.General;1589275900;dev_controlled",
+      "PCStudioApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "PlayStationClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank",
+      "UWPApp": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;489220026;flagbank",
+      "XboxClient": "1;ConsumerApps.Platforms.SplitPane;ConsumerApps.Platforms.SplitPaneHighMemoryBucket;563039760;flagbank"
+    }
   }
 }
