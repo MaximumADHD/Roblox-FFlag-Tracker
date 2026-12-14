@@ -1,5 +1,4 @@
 {
-  "DFFlagAANullRolloutTest_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-14T18:02:48",
   "DFFlagPauseSurfaceControllerBeforeSwappingDataModel2": true,
   "DFFlagRobloxTelemetryEnableSenderCallback2": true,
   "DFFlagRobloxTelemetryEnableSenderCallback4": true,
@@ -8,14 +7,10 @@
   "DFStringSkipFieldOverwriteWhitelist": "device,osversion,64bit",
   "FFlagAXSpawnEffectTilesForSubscribers_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T18:14:02",
   "FFlagAppChatReactionsIxpEnabled_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T17:55:03",
-  "FFlagBuildExperienceLibraryAudioScrub_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-14T18:07:00",
-  "FFlagBuildExperienceLibraryTilePlayback_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-14T18:07:29",
   "FFlagBuildExperienceTurnWorkAnimation_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T18:06:25",
   "FFlagBuildExperienceTurnWorkTelemetry_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T18:09:40",
-  "FFlagBuildExperienceWorldJoystick_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-14T18:08:00",
   "FFlagFlyoutUseFoundationPrimaryNavItem_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T17:58:18",
-  "FFlagLuaAppFriendRequestBadgeUseFriendsRequestsStore_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-14T18:08:34",
-  "FFlagLuaAppSearchPillPersonalizedRecommendationsEntryPoint_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1309031777;2026-12-14T17:04:28",
+  "FFlagLuaAppSduiFullBleedHero_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T17:09:45",
   "FFlagNapEvidenceImages_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T18:55:08",
   "FFlagPromptsVideoSheetSupport_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T18:12:56",
   "FFlagReactionPickerShiftHighlight_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T17:51:55",
@@ -28,5 +23,6 @@
   "FFlagUpdateFmodVorbisDecoder": true,
   "FFlagUwpAlwaysLinkToSlashDownload": false,
   "FIntUwpDeprecationDate": 1763672400,
-  "FStringRecaptchaPublicKey": "6LfGiSYTAAAAAPc4LIL1uV1J-4tHIu7CQ-M4baE5"
+  "FStringRecaptchaPublicKey": "6LfGiSYTAAAAAPc4LIL1uV1J-4tHIu7CQ-M4baE5",
+  "FStringStudioPlayModeAllowedBuiltins_Staged": "Debugger.rbxm,SelectDragger.rbxm,SimulationStep.rbxm,MoveDragger.rbxm,ScaleDragger.rbxm,RotateDragger.rbxm,Tutorials.rbxm,AttenuationCurveEditor.rbxm,StreamingServiceDispatcherRegistry.rbxm,AudioEqualizerEditor.rbxm,DirectionalCurveEditor.rbxm,ExplorerPlugin.rbxm,PerformanceTools.rbxm,FindReplaceAll.rbxm,ControlsEmulator.rbxm,MultitouchEmulator.rbxm,InputActionManager.rbxm,AudioViewportVisualizations.rbxm,AudioActivityMonitor.rbxm;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-14T17:10:18"
 }
