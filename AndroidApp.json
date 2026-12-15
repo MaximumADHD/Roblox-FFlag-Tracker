@@ -383,6 +383,7 @@
   "FFlagFixAndroidPaymentsProtocolPurchaseFinishedNpe": true,
   "FFlagFixAndroidWebDialogPaymentSessionId": true,
   "FFlagFixCLI125315_IXP": "1;Portal.DeviceModelBiasAA-1752081940;DeviceModelBiasAA;2141074016;flagbank",
+  "FFlagFixD3D11NoCrashTextureCreate_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-15T18:47:10",
   "FFlagFixHapticProtocolCancelCrash_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-15T18:25:37",
   "FFlagFixNotCallingCallbackAfterBlockingDMDestroy": true,
   "FFlagFixTextMismatchAndOverlap": true,
