@@ -1,38 +1,4 @@
 {
-  "Type": "ChannelsAndPlatforms",
-  "Value": {
-    "LIVE": {
-      "AndroidApp": 110,
-      "iOSApp": 500,
-      "MacDesktopClient": 110,
-      "MacStudioApp": 500,
-      "PCDesktopClient": 500,
-      "PCStudioApp": 500,
-      "PlayStationClient": 110,
-      "UWPApp": 500,
-      "XboxClient": 110
-    },
-    "zcanary": {
-      "AndroidApp": 110,
-      "iOSApp": 110,
-      "MacDesktopClient": 110,
-      "MacStudioApp": 110,
-      "PCDesktopClient": 500,
-      "PCStudioApp": 110,
-      "PlayStationClient": 110,
-      "UWPApp": 110,
-      "XboxClient": 110
-    },
-    "zintegration": {
-      "AndroidApp": 110,
-      "iOSApp": 110,
-      "MacDesktopClient": 110,
-      "MacStudioApp": 110,
-      "PCDesktopClient": 110,
-      "PCStudioApp": 110,
-      "PlayStationClient": 500,
-      "UWPApp": 110,
-      "XboxClient": 110
-    }
-  }
+  "Type": "Unified",
+  "Value": 500
 }
