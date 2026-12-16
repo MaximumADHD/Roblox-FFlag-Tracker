@@ -1,8 +1,7 @@
 {
-  "Type": "Channels",
+  "Type": "Platforms",
   "Value": {
-    "LIVE": "DMCTBuffer;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1765056738;2026-12-16T18:22:12",
-    "zcanary": "DMCTBuffer;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1765056738;2026-12-16T18:22:12",
-    "zintegration": "DMCTBuffer;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1765056738;2026-12-16T18:22:12"
+    "MacDesktopClient": "DMCTBuffer;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1765056738;2026-12-16T18:22:12",
+    "PCDesktopClient": "DMCTBuffer;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1765056738;2026-12-16T18:22:12"
   }
 }

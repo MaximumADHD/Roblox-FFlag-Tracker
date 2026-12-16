@@ -137,7 +137,6 @@
   "FFlagMainThreadIdle": false,
   "FFlagOtaBackupPatchLoadUncompressedRbxmCache_IXP": "1;App.DestroyLuaAppV2Layer;HarmonyLuaAppBytecodeSavingsExperimentV2;1819203616;flagbank",
   "FFlagPerformanceControlAddToMemoryBuffer_IXP": "1;App.DestroyLuaAppV2Layer;HarmonyLuaAppBytecodeSavingsExperimentV2;1819203616;flagbank",
-  "FFlagPerformanceControlBinaryThrottleEnabled_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1765056738;2026-12-16T18:22:12",
   "FFlagPerformanceControlUseNewMacMemAvailable": true,
   "FFlagPersonalizedInstallerDeeplinkCompatible": true,
   "FFlagProMotionSupport": false,
@@ -181,6 +180,5 @@
   "FStringFeature_CookieStoreMacStickyEnabled": "564;100",
   "FStringFeature_DisableOldCookieManagementSticky": "569;100",
   "FStringFeature_UnifiedCookieProtocolEnabledSticky": "569;100",
-  "FStringNetStackDummyClientEnabledMajorVersions": "",
-  "FStringPerformanceControlBinaryThrottleTunables_Staged": "DMCTBuffer;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1765056738;2026-12-16T18:22:12"
+  "FStringNetStackDummyClientEnabledMajorVersions": ""
 }
