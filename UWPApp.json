@@ -6,8 +6,6 @@
   "DFFlagSendELFTelemetryInPlayerConfigurer_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-16T19:41:16",
   "DFIntUwpPurchaseAnalyticsThrottleHundrethsPercent": 10000,
   "DFStringSkipFieldOverwriteWhitelist": "device,osversion,64bit",
-  "FFlagCrashAttributeEngineContextGuid_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-16T18:17:48",
-  "FFlagSentryUtpEnvironmentEnabled_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-16T18:16:43",
   "FFlagServerAuthorityPerPlayerInputBuffer_Staged": "false;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-16T18:48:30",
   "FFlagSocialTabsPageIxpEnabled_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-16T18:56:18",
   "FFlagUWPCheckTTIBlockingDialog": true,
