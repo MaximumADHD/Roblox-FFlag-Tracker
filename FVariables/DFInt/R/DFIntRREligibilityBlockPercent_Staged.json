@@ -1,4 +1,7 @@
 {
-  "Type": "Unified",
-  "Value": "0;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-16T19:49:29"
+  "Type": "Channels",
+  "Value": {
+    "LIVE": "0;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-16T19:49:29",
+    "zcanary": "0;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-16T19:49:29"
+  }
 }
