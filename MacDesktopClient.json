@@ -107,6 +107,7 @@
   "FFlagFRMUseSteppedFrameTimeTarget_IXP": "1;FRM_Experiments;FRM_DrawModerateAndDRS_Mac;1376236177;flagbank",
   "FFlagFireErrorRCCTimeoutSignal": true,
   "FFlagFixContactListNilCamera": true,
+  "FFlagFmodUseRuntimeThreading5_Staged": "true;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-17T18:50:31",
   "FFlagFoundationPopoverClickOutsideInGuiShadow": true,
   "FFlagFoundationPopoverRecomputeContentSize": true,
   "FFlagGraphicsMetalNoDestruct": true,
@@ -156,7 +157,6 @@
   "FFlagSharedStringMmapRbxmBytecodeViewReaders_IXP": "1;App.DestroyLuaAppV2Layer;HarmonyLuaAppBytecodeSavingsExperimentV2;1819203616;flagbank",
   "FFlagSurfaceControllerCleanup6": false,
   "FFlagTelemetryLockEventIngestReporterMap": true,
-  "FFlagUFRSupportDisclaimerVariant_IXP": "1;UserSafety.FeatureRestriction.Voice.UserID;UserSafety.FeatureRestriction.Voice.UserID.ReactiveFeatureRestrictions;1006370823;dev_controlled",
   "FFlagUnifiedCookieProtocolEnabledSticky": true,
   "FFlagUserInputRefactor2": false,
   "FFlagVideoEnableHevcDecode": true,
@@ -179,7 +179,5 @@
   "FStringFeature_CookieStoreMacStickyEnabled": "564;100",
   "FStringFeature_DisableOldCookieManagementSticky": "569;100",
   "FStringFeature_UnifiedCookieProtocolEnabledSticky": "569;100",
-  "FStringNetStackDummyClientEnabledMajorVersions": "",
-  "FStringProactiveVoiceNudgeCopyVariant_IXP": "1;UserSafety.FeatureRestriction.Voice.UserID;UserSafety.FeatureRestriction.Voice.UserID.ReactiveFeatureRestrictions;1006370823;dev_controlled",
-  "FStringProactiveVoiceTimeoutCopyVariant_IXP": "1;UserSafety.FeatureRestriction.Voice.UserID;UserSafety.FeatureRestriction.Voice.UserID.ReactiveFeatureRestrictions;1006370823;dev_controlled"
+  "FStringNetStackDummyClientEnabledMajorVersions": ""
 }
